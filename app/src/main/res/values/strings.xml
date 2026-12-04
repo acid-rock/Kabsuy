@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">Kabsuy</string>
+    <string name="app_tagline">Your AI review companion</string>
+    <string name="cd_logo">Kabsuy logo</string>
+
+    <!-- Auth -->
+    <string name="hint_name">Your name</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm password</string>
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Log in to keep reviewing.</string>
+    <string name="register_title">Create your account</string>
+    <string name="register_subtitle">Turn your notes into summaries, flashcards, and quizzes.</string>
+    <string name="action_log_in">Log in</string>
+    <string name="action_go_register">No account yet? Create one</string>
+    <string name="action_go_login">Already have an account? Log in</string>
+    <string name="title_register">Create account</string>
+    <string name="action_register">Create account</string>
+    <string name="action_google">Continue with Google</string>
+    <string name="divider_or">or</string>
+    <string name="action_sign_out">Sign out</string>
+
+    <!-- Home -->
+    <!-- Quoted so Android keeps the space before the name. -->
+    <string name="greeting_prefix">"Hello there, "</string>
+    <string name="greeting_suffix">!</string>
+    <string name="greeting_fallback_name">Student</string>
+    <string name="title_my_study_sets">Your study sets</string>
+    <string name="sets_summary_none">Add your notes, a PDF, or photos to get started.</string>
+    <plurals name="sets_summary">
+        <item quantity="one">You have %d study set. Pick it up and keep reviewing!</item>
+        <item quantity="other">You have %d study sets. Pick one and keep reviewing!</item>
+    </plurals>
+    <string name="empty_title">No study sets yet</string>
+    <string name="empty_study_sets">Tap New study set to add your notes, a PDF, or photos of your notes.</string>
+    <string name="action_new_study_set">New study set</string>
+    <string name="cd_switch_to_dark">Switch to dark mode</string>
+    <string name="cd_switch_to_light">Switch to light mode</string>
+    <string name="cd_profile_menu">Account menu</string>
+    <string name="dialog_delete_title">Delete this study set?</string>
+    <string name="dialog_delete_message">\"%1$s\" and its summary and flashcards will be removed.</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_ok">OK</string>
+    <string name="action_continue_anyway">Continue anyway</string>
+    <string name="dialog_overlay_title">Another app is covering the screen</string>
+    <string name="dialog_overlay_message">An app is drawing on top of Kabsuy, for example Messenger chat heads, a floating button, a screen filter, or a screen recorder. While it\'s on, Google\'s account window ignores your taps to keep your account safe.\n\nClose it first (drag a chat head down to the X), then tap \"Continue with Google\" again.</string>
+
+    <!-- New study set -->
+    <string name="title_new_study_set">New study set</string>
+    <string name="hint_title">Title (e.g., Biology Chapter 3)</string>
+    <string name="label_source">Add your material</string>
+    <string name="mode_text">Text</string>
+    <string name="mode_pdf">PDF</string>
+    <string name="mode_photos">Photos</string>
+    <string name="hint_notes">Paste or type your notes</string>
+    <string name="pdf_panel_title">Upload a PDF</string>
+    <string name="pdf_panel_hint">Gemini reads the PDF and turns it into notes.</string>
+    <string name="photos_panel_title">Photos of your notes</string>
+    <string name="photos_panel_hint">Up to 5 photos. Handwriting is fine.</string>
+    <string name="action_choose_pdf">Choose PDF</string>
+    <string name="pdf_none">No PDF chosen (max 14 MB)</string>
+    <string name="action_gallery">Gallery</string>
+    <string name="action_camera">Camera</string>
+    <string name="action_clear_photos">Clear</string>
+    <string name="photos_count">%1$d of %2$d photos added</string>
+    <string name="action_create">Create study set</string>
+
+    <!-- Study set -->
+    <string name="label_review_tools">Review tools</string>
+    <string name="label_your_notes">Your notes</string>
+    <string name="action_show_all_notes">Show all notes</string>
+    <string name="action_show_less">Show less</string>
+    <string name="feature_summary">Summary</string>
+    <string name="feature_summary_desc">Key points at a glance</string>
+    <string name="feature_flashcards">Flashcards</string>
+    <string name="feature_flashcards_desc">Flip through key terms</string>
+    <string name="feature_quiz">Practice quiz</string>
+    <string name="feature_quiz_desc">5 questions with feedback</string>
+    <string name="feature_tutor">Ask the tutor</string>
+    <string name="feature_tutor_desc">Chat about your notes</string>
+    <string name="source_text">Typed notes</string>
+    <string name="source_pdf">PDF</string>
+    <string name="source_photos">Photos</string>
+
+    <!-- Feature screens -->
+    <string name="action_regenerate">Regenerate</string>
+    <string name="summary_card_title">Key points</string>
+    <string name="ai_disclaimer">Made by Gemini from your notes. Double-check important facts.</string>
+    <string name="flashcard_hint">Tap the card to flip it. Swipe for the next one.</string>
+    <string name="flashcard_front">QUESTION</string>
+    <string name="flashcard_back">ANSWER</string>
+    <string name="action_check_answer">Check answer</string>
+    <string name="action_new_quiz">Take a new quiz</string>
+    <string name="action_done">Done</string>
+    <string name="hint_ask_tutor">Ask about your notes…</string>
+    <string name="action_send">Send</string>
+    <string name="tutor_name">Kabsuy tutor</string>
+</resources>

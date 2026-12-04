@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Kabsupanion type scale and widget styles.
+    Logo word-mark: Roboto Condensed bold (sans-serif-condensed), like Kabsupanion.
+    Student's name in the greeting: a script face (cursive), set from code.
+-->
+<resources>
+    <!-- ============ Text ============ -->
+    <style name="TextAppearance.Kabsuy.Logo" parent="">
+        <item name="android:fontFamily">sans-serif-condensed</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/logo_text</item>
+    </style>
+
+    <style name="TextAppearance.Kabsuy.Greeting" parent="">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textColor">@color/accent_text</item>
+    </style>
+
+    <style name="TextAppearance.Kabsuy.SectionTitle" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Kabsuy.CardTitle" parent="">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Kabsuy.Body" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_body</item>
+        <item name="android:lineSpacingExtra">2sp</item>
+    </style>
+
+    <style name="TextAppearance.Kabsuy.Reading" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/text_body</item>
+        <item name="android:lineSpacingExtra">5sp</item>
+    </style>
+
+    <style name="TextAppearance.Kabsuy.Muted" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+
+    <!-- Small uppercase section label, e.g. "REVIEW TOOLS" -->
+    <style name="TextAppearance.Kabsuy.Label" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+
+    <!-- Gray pill, e.g. "PDF" on a study set -->
+    <style name="TextAppearance.Kabsuy.Tag" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/tag_text</item>
+    </style>
+
+    <style name="TextAppearance.Kabsuy.ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Kabsuy.ToolbarSubtitle" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+
+    <style name="TextAppearance.Kabsuy.ProfileName" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/text_body</item>
+    </style>
+
+    <style name="TextAppearance.Kabsuy.ProfileDetail" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">@color/text_muted</item>
+    </style>
+
+    <style name="TextAppearance.Kabsuy.PopupItem" parent="">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/popup_text</item>
+    </style>
+
+    <style name="TextAppearance.Kabsuy.Button" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <!-- ============ Shapes ============ -->
+    <style name="ShapeAppearance.Kabsuy.Small" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Kabsuy.Logo" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">6dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Kabsuy.LogoLarge" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">18dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Kabsuy.Pill" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- ============ Widgets ============ -->
+    <style name="Widget.Kabsuy.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/topbar_bg</item>
+        <item name="titleTextAppearance">@style/TextAppearance.Kabsuy.ToolbarTitle</item>
+        <item name="subtitleTextAppearance">@style/TextAppearance.Kabsuy.ToolbarSubtitle</item>
+        <item name="navigationIconTint">@color/text_body</item>
+    </style>
+
+    <!-- Solid brand-green button (same green in light and dark mode, like Kabsupanion) -->
+    <style name="Widget.Kabsuy.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/button_filled_bg</item>
+        <item name="android:textColor">@color/button_filled_text</item>
+        <item name="iconTint">@color/button_filled_text</item>
+        <item name="rippleColor">@color/ripple_on_green</item>
+        <item name="android:textAppearance">@style/TextAppearance.Kabsuy.Button</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Kabsuy.Small</item>
+        <item name="android:minHeight">52dp</item>
+    </style>
+
+    <style name="Widget.Kabsuy.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textColor">@color/link_text</item>
+        <item name="iconTint">@color/link_text</item>
+        <item name="strokeColor">@color/input_border</item>
+        <item name="android:textAppearance">@style/TextAppearance.Kabsuy.Button</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Kabsuy.Small</item>
+        <item name="android:minHeight">52dp</item>
+    </style>
+
+    <style name="Widget.Kabsuy.Button.Text" parent="Widget.Material3.Button.TextButton">
+        <item name="android:textColor">@color/link_text</item>
+        <item name="iconTint">@color/link_text</item>
+        <item name="android:textAppearance">@style/TextAppearance.Kabsuy.Button</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Kabsuy.Small</item>
+    </style>
+
+    <!-- White "Continue with Google" button; the G logo keeps its own colors. -->
+    <style name="Widget.Kabsuy.Button.Google" parent="Widget.Kabsuy.Button.Outlined">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="backgroundTint">@color/surface</item>
+        <item name="iconTint">@null</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconSize">20dp</item>
+        <item name="iconPadding">12dp</item>
+    </style>
+
+    <!-- One option of the Text / PDF / Photos switch on the New study set screen -->
+    <style name="Widget.Kabsuy.Button.Segment" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="backgroundTint">@color/segment_bg</item>
+        <item name="android:textColor">@color/segment_text</item>
+        <item name="iconTint">@color/segment_text</item>
+        <item name="strokeColor">@color/segment_stroke</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconSize">18dp</item>
+        <item name="iconPadding">6dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.Kabsuy.Button</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+    </style>
+
+    <style name="Widget.Kabsuy.TextInput" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="shapeAppearance">@style/ShapeAppearance.Kabsuy.Small</item>
+    </style>
+
+    <style name="Widget.Kabsuy.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/surface</item>
+        <item name="strokeColor">@color/card_border</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+
+    <!-- Square tile on the study set screen (Summary, Flashcards, …) -->
+    <style name="Widget.Kabsuy.Card.Tile">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <!-- Green circle behind an icon -->
+    <style name="Kabsuy.IconBadge" parent="">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:background">@drawable/bg_icon_badge</item>
+        <item name="android:padding">11dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:importantForAccessibility">no</item>
+        <item name="tint">@color/link_text</item>
+    </style>
+</resources>

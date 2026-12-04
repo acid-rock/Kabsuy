@@ -1,0 +1,45 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!--
+        Kabsuy uses the Kabsupanion look: brand green #1B651B, gray neutrals, white top bars with a
+        thin border, and cards with a 1dp outline and 12dp corners. Light/dark switching comes from
+        DayNight plus values-night/colors.xml, so this one theme serves both modes.
+    -->
+    <style name="Base.Theme.Kabsuy" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_dynamic</item>
+        <item name="colorOnPrimary">@color/on_primary_dynamic</item>
+        <item name="colorPrimaryContainer">@color/green_tint</item>
+        <item name="colorOnPrimaryContainer">@color/accent_text</item>
+        <item name="colorSecondary">@color/primary_dynamic</item>
+        <item name="colorOnSecondary">@color/on_primary_dynamic</item>
+        <item name="colorSecondaryContainer">@color/green_tint</item>
+        <item name="colorOnSecondaryContainer">@color/accent_text</item>
+        <item name="colorTertiary">@color/primary_dynamic</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceVariant">@color/tag_bg</item>
+        <item name="colorOnSurfaceVariant">@color/text_muted</item>
+        <item name="colorOutline">@color/input_border</item>
+        <item name="colorError">@color/wrong_red</item>
+        <item name="colorControlHighlight">@color/ripple</item>
+        <item name="android:colorBackground">@color/bg_page</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="android:windowBackground">@color/bg_page</item>
+
+        <!-- System bars blend into the top bar and the page, like Kabsupanion. -->
+        <item name="android:statusBarColor">@color/topbar_bg</item>
+        <item name="android:windowLightStatusBar">@bool/light_system_bars</item>
+        <item name="android:navigationBarColor">@color/bg_page</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">@bool/light_system_bars</item>
+
+        <!-- Default widget styles (see styles.xml) -->
+        <item name="toolbarStyle">@style/Widget.Kabsuy.Toolbar</item>
+        <item name="materialButtonStyle">@style/Widget.Kabsuy.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.Kabsuy.Button.Outlined</item>
+        <item name="borderlessButtonStyle">@style/Widget.Kabsuy.Button.Text</item>
+        <item name="textInputStyle">@style/Widget.Kabsuy.TextInput</item>
+        <item name="textInputOutlinedStyle">@style/Widget.Kabsuy.TextInput</item>
+        <item name="materialCardViewStyle">@style/Widget.Kabsuy.Card</item>
+    </style>
+
+    <style name="Theme.Kabsuy" parent="Base.Theme.Kabsuy" />
+</resources>

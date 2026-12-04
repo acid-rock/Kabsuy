@@ -1,0 +1,105 @@
+{
+  "project_info": {
+    "project_number": "855642615021",
+    "project_id": "syncoraauth",
+    "storage_bucket": "syncoraauth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855642615021:android:be86c992312c76d684b0e4",
+        "android_client_info": {
+          "package_name": "com.example.activity4_group8"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "855642615021-drkhp4tkea4lodv0uvgsmf2pfggeieqt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOqW-r7gEnDTJMppBQ6oL3vQbxo1g-b0I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "855642615021-drkhp4tkea4lodv0uvgsmf2pfggeieqt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855642615021:android:45690baabb480e3184b0e4",
+        "android_client_info": {
+          "package_name": "com.example.kabsuy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "855642615021-hcnej2erg4c5m4f2svg0dnnfk3i1dcnq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.kabsuy",
+            "certificate_hash": "c5247e6a4ca087cfe9a923221124527643a88e93"
+          }
+        },
+        {
+          "client_id": "855642615021-drkhp4tkea4lodv0uvgsmf2pfggeieqt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOqW-r7gEnDTJMppBQ6oL3vQbxo1g-b0I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "855642615021-drkhp4tkea4lodv0uvgsmf2pfggeieqt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855642615021:android:fbb1c8dbfd7716d684b0e4",
+        "android_client_info": {
+          "package_name": "cvsu.edu"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "855642615021-drkhp4tkea4lodv0uvgsmf2pfggeieqt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOqW-r7gEnDTJMppBQ6oL3vQbxo1g-b0I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "855642615021-drkhp4tkea4lodv0uvgsmf2pfggeieqt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

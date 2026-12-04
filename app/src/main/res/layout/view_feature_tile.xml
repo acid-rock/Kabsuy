@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Inside of one review-tool tile; StudySetActivity fills the icon and text. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="132dp"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/tile_icon"
+        style="@style/Kabsuy.IconBadge"
+        tools:src="@drawable/ic_article" />
+
+    <TextView
+        android:id="@+id/tile_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textAppearance="@style/TextAppearance.Kabsuy.CardTitle"
+        tools:text="Summary" />
+
+    <TextView
+        android:id="@+id/tile_desc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textAppearance="@style/TextAppearance.Kabsuy.Muted"
+        android:textSize="12sp"
+        tools:text="Key points at a glance" />
+</LinearLayout>
